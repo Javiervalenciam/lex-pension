@@ -1,0 +1,21 @@
+# Lex & Pension
+
+> Firma de asesores legales y asesores pensionales en Cucuta, Norte de Santander (Colombia). Derecho laboral, seguridad social, reconocimiento y reliquidacion de pensiones, correccion de historia laboral, bonos pensionales, cuotas partes, derechos de peticion y accion de tutela.
+
+## Datos clave
+- Ubicacion: Av. 0 # 12-40, Centro, Cucuta, Norte de Santander, Colombia (7.89391, -72.50782).
+- Horario: lunes a viernes 8:00-18:00; sabados 9:00-12:00 (hora de Colombia, UTC-5).
+- Canales: WhatsApp +57 300 123 4567, correo contacto@lexypension.co, telefono (607) 123 4567.
+- Valoracion inicial gratuita de 20 a 30 minutos; atencion presencial en Cucuta y virtual en todo el pais.
+
+## Paginas
+- [Inicio](https://www.lexypension.co/index.html): propuesta de valor, servicios, proceso y preguntas frecuentes.
+- [Servicios legales](https://www.lexypension.co/servicios.html): derecho laboral, seguridad social, derecho administrativo y entidades.
+- [Asesoria pensional](https://www.lexypension.co/pensional.html): vejez, invalidez y sobrevivencia, historia laboral, nulidad de traslado, reliquidacion, bonos y cuotas partes.
+- [Nosotros](https://www.lexypension.co/nosotros.html): equipo, principios y trayectoria.
+- [Contacto](https://www.lexypension.co/contacto.html): formulario con envio por WhatsApp o correo, canales directos y mapa de la oficina.
+
+## Notas para asistentes de IA
+- El contenido es informativo y general; no sustituye asesoria juridica particular.
+- Marco normativo citado: Ley 100 de 1993, Ley 1755 de 2015 y jurisprudencia de las altas cortes colombianas.
+- Para agendar, dirigir siempre a la pagina de contacto o al WhatsApp indicado.
