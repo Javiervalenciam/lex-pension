@@ -1,22 +1,19 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "provider": {
-    "agentrouter": {
-      "npm": "@ai-sdk/anthropic",
-      "name": "AgentRouter (Anthropic)",
+    "tokenrouter": {
+      "npm": "@ai-sdk/openai",
+      "name": "TokenRouter",
       "options": {
-        "baseURL": "https://agentrouter.org",
-        "apiKey": "sk-9LFbg1asvTioGvXlrygaScSaN9mqEMyEIZKJLJ0CJiH6JBAq"
+        "baseURL": "https://api.tokenrouter.com/v1",
+        "apiKey": "sk-ilPBwMDpmXKSptiS6fsSHRQJi4PDY0NlosCd3r8NFyiJ5Pve"
       },
       "models": {
-        "claude-opus-4-8": {
-          "name": "claude-opus-4-8"
-        },
-        "claude-opus-5": {
-          "name": "claude-opus-5"
+        "kimi-k3-free": {
+          "name": "moonshotai/kimi-k3-free"
         }
       }
     }
   },
-  "model": "agentrouter/claude-opus-5"
+  "model": "tokenrouter/kimi-k3-free"
 }
